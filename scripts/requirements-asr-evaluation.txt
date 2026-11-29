@@ -1,11 +1,12 @@
 # ASR評価専用。APIのpyproject.toml / .venvには追加しない。
 # data/asr/environment-freeze.txt を2026-09-24に転記した版固定スナップショット。
+# 2026-10-24: eMudhra証明書問題への対応としてcertifiのみ更新。
 # 実測環境: Python 3.12.13 / macOS 26.6.2 / Apple Silicon (arm64)。
 # 別OS・別Python版の互換性や配布wheelのハッシュを保証するlockではない。
 # 利用方法と別途必要なモデル・実行ファイルは docs/asr-recognition.md を参照。
 annotated-doc==0.0.5
 anyio==4.15.1
-certifi==2026.7.22
+certifi==2026.10.19
 cffi==2.1.1
 charset-normalizer==3.5.1
 filelock==4.0.3
